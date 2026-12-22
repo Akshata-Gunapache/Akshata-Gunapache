@@ -128,12 +128,12 @@
  <summary><img src="https://img.icons8.com/nolan/64/time-machine.png"/ align="center" height="30" width="30"><b><h3> Recent GitHub Activity</h3></summary>
 	 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/nagesh-merva/CHEFS_BHOJAN_WEBSITE/pull/1) in [nagesh-merva/CHEFS_BHOJAN_WEBSITE](https://github.com/nagesh-merva/CHEFS_BHOJAN_WEBSITE)
-2. 🗣 Commented on [#80](https://github.com/VidhiBhatt01/The-Frontend-Store/issues/80) in [VidhiBhatt01/The-Frontend-Store](https://github.com/VidhiBhatt01/The-Frontend-Store)
-3. 🗣 Commented on [#80](https://github.com/VidhiBhatt01/The-Frontend-Store/issues/80) in [VidhiBhatt01/The-Frontend-Store](https://github.com/VidhiBhatt01/The-Frontend-Store)
-4. 💪 Opened PR [#81](https://github.com/VidhiBhatt01/The-Frontend-Store/pull/81) in [VidhiBhatt01/The-Frontend-Store](https://github.com/VidhiBhatt01/The-Frontend-Store)
-5. 💪 Opened PR [#80](https://github.com/VidhiBhatt01/The-Frontend-Store/pull/80) in [VidhiBhatt01/The-Frontend-Store](https://github.com/VidhiBhatt01/The-Frontend-Store)
-6. 🗣 Commented on [#65](https://github.com/VidhiBhatt01/The-Frontend-Store/issues/65) in [VidhiBhatt01/The-Frontend-Store](https://github.com/VidhiBhatt01/The-Frontend-Store)
+1. 🎉 Merged PR [#3](https://github.com/AkshatJain1911/mealapp/pull/3) in [AkshatJain1911/mealapp](https://github.com/AkshatJain1911/mealapp)
+2. 💪 Opened PR [#3](https://github.com/AkshatJain1911/mealapp/pull/3) in [AkshatJain1911/mealapp](https://github.com/AkshatJain1911/mealapp)
+3. 🎉 Merged PR [#2](https://github.com/AkshatJain1911/mealapp/pull/2) in [AkshatJain1911/mealapp](https://github.com/AkshatJain1911/mealapp)
+4. 💪 Opened PR [#2](https://github.com/AkshatJain1911/mealapp/pull/2) in [AkshatJain1911/mealapp](https://github.com/AkshatJain1911/mealapp)
+5. 🎉 Merged PR [#1](https://github.com/AkshatJain1911/mealapp/pull/1) in [AkshatJain1911/mealapp](https://github.com/AkshatJain1911/mealapp)
+6. 💪 Opened PR [#1](https://github.com/AkshatJain1911/mealapp/pull/1) in [AkshatJain1911/mealapp](https://github.com/AkshatJain1911/mealapp)
 7. ❗️ Opened issue [#68](https://github.com/VidhiBhatt01/The-Frontend-Store/issues/68) in [VidhiBhatt01/The-Frontend-Store](https://github.com/VidhiBhatt01/The-Frontend-Store)
 <!--END_SECTION:activity-->
 	 
